@@ -35,17 +35,19 @@ Outside work, I enjoy building Python tools and exploring data analysis, documen
 
 ## Selected projects
 
-A selection of publicly available repositories:
+A selection of publicly available repositories. These cards link directly to the source code and show repository details.
 
-| Project | Description | Technology |
-| :--- | :--- | :--- |
-| [**SecureGate**](https://github.com/ki321g/SecureGate) | IoT access-control project using multifactor authentication | Python |
-| [**AMS**](https://github.com/ki321g/AMS) | Automated Management Systems | Python |
-| [**MovieAPP**](https://github.com/ki321g/MovieAPP) | Movie application built around the TMDB API and Firebase | TypeScript |
-| [**RC-POI-Svelte**](https://github.com/ki321g/RC-POI-Svelte) | Rugby club points-of-interest frontend | Svelte |
-| [**WeatherTOP**](https://github.com/ki321g/WeatherTOP) | Companion application for a modular weather station | Web development |
+<div align="center">
+
+<a href="https://github.com/ki321g/SecureGate"><img src="https://github-readme-stats.vercel.app/api/pin/?username=ki321g&repo=SecureGate&theme=github_dark&hide_border=false&border_color=30363d" alt="SecureGate GitHub repository card" /></a>
+<a href="https://github.com/ki321g/AMS"><img src="https://github-readme-stats.vercel.app/api/pin/?username=ki321g&repo=AMS&theme=github_dark&hide_border=false&border_color=30363d" alt="AMS GitHub repository card" /></a>
+<a href="https://github.com/ki321g/MovieAPP"><img src="https://github-readme-stats.vercel.app/api/pin/?username=ki321g&repo=MovieAPP&theme=github_dark&hide_border=false&border_color=30363d" alt="MovieAPP GitHub repository card" /></a>
+<a href="https://github.com/ki321g/RC-POI-Svelte"><img src="https://github-readme-stats.vercel.app/api/pin/?username=ki321g&repo=RC-POI-Svelte&theme=github_dark&hide_border=false&border_color=30363d" alt="RC-POI-Svelte GitHub repository card" /></a>
+<a href="https://github.com/ki321g/WeatherTOP"><img src="https://github-readme-stats.vercel.app/api/pin/?username=ki321g&repo=WeatherTOP&theme=github_dark&hide_border=false&border_color=30363d" alt="WeatherTOP GitHub repository card" /></a>
 
 **[Browse all repositories →](https://github.com/ki321g?tab=repositories)**
+
+</div>
 
 ## Building & exploring
 
