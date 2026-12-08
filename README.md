@@ -1,6 +1,6 @@
 <div align="center">
 
-![Kieron Garvey | Senior Systems Engineer](assets/kieron-banner.png)
+![Kieron Garvey | Senior Systems Engineer](assets/kieron-banner-compact.png)
 
 [![GitHub](https://img.shields.io/badge/GitHub-ki321g-172B45?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ki321g)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-087EAE?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kierongarvey/)
@@ -35,19 +35,24 @@ Outside work, I enjoy building Python tools and exploring data analysis, documen
 
 ## Selected projects
 
-A selection of publicly available repositories. Click a card to view its source code.
+A selection of publicly available repositories. Click a card to explore the project.
 
-<div align="center">
+<table>
+  <tr>
+    <td width="50%"><a href="https://github.com/ki321g/SecureGate"><img src="assets/SecureGate-card.png" alt="SecureGate project" width="100%" /></a></td>
+    <td width="50%"><a href="https://github.com/ki321g/AMS"><img src="assets/AMS-card.png" alt="AMS project" width="100%" /></a></td>
+  </tr>
+  <tr>
+    <td width="50%"><a href="https://github.com/ki321g/MovieAPP"><img src="assets/MovieAPP-card.png" alt="MovieAPP project" width="100%" /></a></td>
+    <td width="50%"><a href="https://github.com/ki321g/RC-POI-Svelte"><img src="assets/RC-POI-Svelte-card.png" alt="RC-POI-Svelte project" width="100%" /></a></td>
+  </tr>
+  <tr>
+    <td width="50%"><a href="https://github.com/ki321g/WeatherTOP"><img src="assets/WeatherTOP-card.png" alt="WeatherTOP project" width="100%" /></a></td>
+    <td width="50%"><a href="https://github.com/ki321g/WeatherTOP-V2"><img src="assets/WeatherTOP-V2-card.png" alt="WeatherTOP-V2 project" width="100%" /></a></td>
+  </tr>
+</table>
 
-<a href="https://github.com/ki321g/SecureGate"><img src="assets/SecureGate.png" alt="SecureGate project" width="47%" /></a>
-<a href="https://github.com/ki321g/AMS"><img src="assets/AMS.png" alt="AMS project" width="47%" /></a>
-<a href="https://github.com/ki321g/MovieAPP"><img src="assets/MovieAPP.png" alt="MovieAPP project" width="47%" /></a>
-<a href="https://github.com/ki321g/RC-POI-Svelte"><img src="assets/RC-POI-Svelte.png" alt="RC-POI-Svelte project" width="47%" /></a>
-<a href="https://github.com/ki321g/WeatherTOP"><img src="assets/WeatherTOP.png" alt="WeatherTOP project" width="47%" /></a>
-
-**[Browse all repositories →](https://github.com/ki321g?tab=repositories)**
-
-</div>
+<p align="center"><a href="https://github.com/ki321g?tab=repositories">Browse all repositories →</a></p>
 
 ## Building & exploring
 
