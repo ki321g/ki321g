@@ -35,15 +35,15 @@ Outside work, I enjoy building Python tools and exploring data analysis, documen
 
 ## Selected projects
 
-A selection of publicly available repositories. These cards link directly to the source code and show repository details.
+A selection of publicly available repositories. Click a card to view its source code.
 
 <div align="center">
 
-<a href="https://github.com/ki321g/SecureGate"><img src="https://github-readme-stats.vercel.app/api/pin/?username=ki321g&repo=SecureGate&theme=github_dark&hide_border=false&border_color=30363d" alt="SecureGate GitHub repository card" /></a>
-<a href="https://github.com/ki321g/AMS"><img src="https://github-readme-stats.vercel.app/api/pin/?username=ki321g&repo=AMS&theme=github_dark&hide_border=false&border_color=30363d" alt="AMS GitHub repository card" /></a>
-<a href="https://github.com/ki321g/MovieAPP"><img src="https://github-readme-stats.vercel.app/api/pin/?username=ki321g&repo=MovieAPP&theme=github_dark&hide_border=false&border_color=30363d" alt="MovieAPP GitHub repository card" /></a>
-<a href="https://github.com/ki321g/RC-POI-Svelte"><img src="https://github-readme-stats.vercel.app/api/pin/?username=ki321g&repo=RC-POI-Svelte&theme=github_dark&hide_border=false&border_color=30363d" alt="RC-POI-Svelte GitHub repository card" /></a>
-<a href="https://github.com/ki321g/WeatherTOP"><img src="https://github-readme-stats.vercel.app/api/pin/?username=ki321g&repo=WeatherTOP&theme=github_dark&hide_border=false&border_color=30363d" alt="WeatherTOP GitHub repository card" /></a>
+<a href="https://github.com/ki321g/SecureGate"><img src="assets/SecureGate.png" alt="SecureGate project" width="47%" /></a>
+<a href="https://github.com/ki321g/AMS"><img src="assets/AMS.png" alt="AMS project" width="47%" /></a>
+<a href="https://github.com/ki321g/MovieAPP"><img src="assets/MovieAPP.png" alt="MovieAPP project" width="47%" /></a>
+<a href="https://github.com/ki321g/RC-POI-Svelte"><img src="assets/RC-POI-Svelte.png" alt="RC-POI-Svelte project" width="47%" /></a>
+<a href="https://github.com/ki321g/WeatherTOP"><img src="assets/WeatherTOP.png" alt="WeatherTOP project" width="47%" /></a>
 
 **[Browse all repositories →](https://github.com/ki321g?tab=repositories)**
 
