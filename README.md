@@ -1,12 +1,66 @@
-## 👋 Hi! I'm Kieron 
-<div>  
-  <img width="200px" align="right" src="https://github.com/ki321g/ki321g/blob/main/imgs/me.jpg"/>
-  <h2>⚡️ A Few Quick Facts</h2>
-  <ul style="list-style: none;">
-    <li>💼 I currently work as a Software Developer with Bausch & Lomb Ireland.</li>
-    <li>📝 Here is how to find me on my <a href="https://www.linkedin.com/in/kierongarvey/">LinkedIn</a>.</li>
-    <li>🎉 Fun Fact: One of my Dogs (<B>Marvel</B>) is driving me <B>NUTS</B> with his squeaky ball.</li>
-  </ul>
+<div align="center">
+
+![Kieron Garvey | Senior Systems Engineer](assets/kieron-banner.png)
+
+[![GitHub](https://img.shields.io/badge/GitHub-ki321g-172B45?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ki321g)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-087EAE?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kierongarvey/)
+[![Repositories](https://img.shields.io/badge/Explore-Repositories-164A76?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ki321g?tab=repositories)
+
 </div>
 
- 
+## Engineering practical solutions
+
+I'm a **Senior Systems Engineer** based in Waterford, Ireland. I work with business-critical manufacturing applications, Oracle databases and system integrations, focusing on reliable systems, maintainable software and reducing manual work through automation.
+
+Outside work, I enjoy building Python tools and exploring data analysis, document processing, Raspberry Pi projects, self-hosted services and home networking.
+
+## Core expertise
+
+| Area | Focus |
+| :--- | :--- |
+| **Oracle & databases** | SQL, PL/SQL, database development and troubleshooting |
+| **Enterprise systems** | Application support, system integration and production reliability |
+| **Practical automation** | Python, data processing and workflow improvements |
+| **Software development** | APIs, JavaScript, TypeScript and Svelte |
+| **Infrastructure** | Linux, Docker, Raspberry Pi and network monitoring |
+
+![Oracle](https://img.shields.io/badge/Oracle-Database-C74634?style=flat-square&logo=oracle&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-254B6A?style=flat-square)
+![PL/SQL](https://img.shields.io/badge/PL%2FSQL-254B6A?style=flat-square)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-333333?style=flat-square&logo=linux&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+
+## Selected projects
+
+A selection of publicly available repositories:
+
+| Project | Description | Technology |
+| :--- | :--- | :--- |
+| [**SecureGate**](https://github.com/ki321g/SecureGate) | IoT access-control project using multifactor authentication | Python |
+| [**AMS**](https://github.com/ki321g/AMS) | Automated Management Systems | Python |
+| [**MovieAPP**](https://github.com/ki321g/MovieAPP) | Movie application built around the TMDB API and Firebase | TypeScript |
+| [**RC-POI-Svelte**](https://github.com/ki321g/RC-POI-Svelte) | Rugby club points-of-interest frontend | Svelte |
+| [**WeatherTOP**](https://github.com/ki321g/WeatherTOP) | Companion application for a modular weather station | Web development |
+
+**[Browse all repositories →](https://github.com/ki321g?tab=repositories)**
+
+## Building & exploring
+
+- **Python automation:** Scripts for collecting and organising rugby results and other structured data.
+- **Data and analysis:** Working with pandas and scikit-learn on practical data problems.
+- **Document processing:** Exploring OCR, document templates and structured data extraction.
+- **Home infrastructure:** Raspberry Pi, Linux, Docker, NAS and self-hosted services.
+- **Network monitoring:** Exploring diagnostics and dashboards for home network performance.
+
+---
+
+<div align="center">
+
+*Reliable systems. Useful automation. Continuous learning.*
+
+[LinkedIn](https://www.linkedin.com/in/kierongarvey/) · [GitHub](https://github.com/ki321g)
+
+</div>
